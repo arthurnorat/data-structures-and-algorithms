@@ -21,3 +21,4 @@ Listed in the order I solved them.
 | 88 | Merge Sorted Array | Easy | |
 | 1 | [Two Sum](TwoSum.java) | Easy | Hash map |
 | 217 | [Contains Duplicate](ContainsDuplicate.java) | Easy | Hash set |
+| 242 | [Valid Anagram](ValidAnagram.java) | Easy | Hash map |
