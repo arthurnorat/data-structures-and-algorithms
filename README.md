@@ -22,3 +22,4 @@ Listed in the order I solved them.
 | 1 | [Two Sum](TwoSum.java) | Easy | Hash map |
 | 217 | [Contains Duplicate](ContainsDuplicate.java) | Easy | Hash set |
 | 242 | [Valid Anagram](ValidAnagram.java) | Easy | Hash map |
+| 125 | [Valid Palindrome](ValidPalindrome.java) | Easy | Two pointers |
