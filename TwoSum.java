@@ -40,8 +40,5 @@ public class TwoSum {
         // Test 03
         int[] result3 = solution.twoSum(new int[]{3, 3}, 6);
         System.out.println("Test 3: [" + result3[0] + ", " + result3[1] + "]");
-
-
-
     }
 }
